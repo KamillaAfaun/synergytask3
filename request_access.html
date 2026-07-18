@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel"><h1>Скрытый пост</h1><p>Введите код, полученный у автора.</p><form method="post" action="{{url_for('access_post', post_id=post.id)}}"><input name="access_code" required><button>Открыть</button></form></section>{% endblock %}

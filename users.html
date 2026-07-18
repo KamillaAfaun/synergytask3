@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Пользователи</h1><div class="grid">{% for u in users %}<a class="card" href="{{url_for('profile', username=u.username)}}"><h2>@{{u.username}}</h2><p>Постов: {{u.posts|length}}</p><p>Подписчиков: {{u.followers|length}}</p></a>{% endfor %}</div>{% endblock %}

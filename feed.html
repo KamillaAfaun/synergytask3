@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Моя лента</h1><div class="grid">{% for post in posts %}{% include '_post_card.html' %}{% else %}<p>Подпишитесь на пользователей.</p>{% endfor %}</div>{% endblock %}
